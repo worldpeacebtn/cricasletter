@@ -2,7 +2,7 @@
 <img width="1440" alt="" src="">
 
 ## Live
-[Visit]([https://xox-blond.vercel.app])
+[Visit][https://xox-blond.vercel.app]
 
 ## Setup
 Download [Node.js](https://nodejs.org/en/download/).
